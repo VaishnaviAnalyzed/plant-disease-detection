@@ -47,10 +47,10 @@ Open http://localhost:5000. The app needs `models/model.keras` and `models/class
 ## Results
 | Metric | Score |
 |---|---|
-| Accuracy | To be added |
-| Precision (macro) | To be added |
-| Recall (macro) | To be added |
-| F1-score (macro) | To be added |
+| Accuracy | 95.03% |
+| Precision (macro) | 94.68% |
+| Recall (macro) | 95.02% |
+| F1-score (macro) | 94.70% |
 
 ## Limitations
 - The training images have plain backgrounds, so field photos may be less accurate.
