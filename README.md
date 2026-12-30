@@ -12,6 +12,18 @@ A deep learning web app that detects plant diseases from leaf photos.
 ## Dataset
 [PlantVillage](https://www.kaggle.com/datasets/emmarex/plantdisease): 15 classes of pepper, potato and tomato leaves. The dataset is not included in this repository.
 
+## Leaf conditions covered
+These comparison graphics are AI-generated illustrations for reference. They are not dataset samples or model outputs.
+
+### Tomato
+![Tomato leaf disease comparison](images/tomato_diseases.png)
+
+### Potato
+![Potato leaf disease comparison](images/potato_diseases.png)
+
+### Bell pepper
+![Bell pepper leaf comparison](images/pepper_diseases.png)
+
 ## Project structure
 | File | Purpose |
 |---|---|
@@ -45,6 +57,8 @@ python app.py
 Open http://localhost:5000. The app needs `models/model.keras` and `models/classes.json`, which training creates.
 
 ## Results
+Measured on 3,101 test images.
+
 | Metric | Score |
 |---|---|
 | Accuracy | 95.03% |
