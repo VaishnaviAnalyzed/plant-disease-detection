@@ -22,7 +22,7 @@ These comparison graphics are AI-generated illustrations for reference. They are
 ![Potato leaf disease comparison](images/potato_diseases.png)
 
 ### Bell pepper
-![Bell pepper leaf comparison](images/pepper_diseases.png)
+![Bell pepper leaf comparison](images/bell_pepper_diseases.png)
 
 ## Project structure
 | File | Purpose |
